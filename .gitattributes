@@ -1,0 +1,4 @@
+* text=auto eol=lf
+tickets.csv -text
+*.csv -text
+*.sha256 -text
